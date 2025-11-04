@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1728
     height: 961
   m_ShowMode: 4
-  m_Title: Scene
+  m_Title: Game
   m_RootView: {fileID: 6}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -48,7 +48,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 21
+  controlID: 918
   draggingID: 0
 --- !u!114 &3
 MonoBehaviour:
@@ -225,7 +225,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 22
+  controlID: 919
   draggingID: 0
 --- !u!114 &10
 MonoBehaviour:
@@ -251,7 +251,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 23
+  controlID: 59
   draggingID: 0
 --- !u!114 &11
 MonoBehaviour:
@@ -319,410 +319,8 @@ MonoBehaviour:
     m_OverlaysVisible: 1
     m_DynamicPanelBehavior: 0
   m_WidgetStates:
-    m_Keys:
-    - Display Stats -> Frame Stats
-    - Display Stats -> Bottlenecks
-    - Display Stats -> Detailed Stats
-    - Material -> Common Material Properties
-    - Material -> Material
-    - Material -> #MaterialRenderingLayers -> Filter Light Layers by Light
-    - Material -> #MaterialRenderingLayers -> Use Light's Shadow Layer Mask
-    - Material -> #MaterialRenderingLayers -> Filter Layers
-    - Material -> Engine
-    - Material -> Attributes
-    - Material -> Properties
-    - Material -> GBuffer
-    - Material -> Material Validator
-    - Material ->  -> Too High Color
-    - Material ->  -> Too Low Color
-    - Material ->  -> Not A Pure Metal Color
-    - Material ->  -> Pure Metals
-    - Material ->  -> Override Global Material Texture Mip Bias
-    - Material ->  -> Debug Global Material Texture Mip Bias Value
-    - Lighting -> Display Light Volumes
-    - Lighting ->  -> Debug Mip
-    - Lighting ->  -> Debug View
-    - Lighting ->  -> Enable Depth Remap
-    - Lighting ->  ->  -> Depth Range Min Value
-    - Lighting ->  ->  -> Depth Range Max Value
-    - Lighting ->  -> Volumetric Clouds Debug Mode
-    - Lighting -> Shadows -> Shadow Debug Mode
-    - Lighting -> Shadows ->  -> Use Selection
-    - Lighting -> Shadows ->  -> Shadow Map Index
-    - Lighting -> Shadows -> Global Shadow Scale Factor
-    - Lighting -> Shadows -> Clear Shadow Atlas
-    - Lighting -> Shadows -> Shadow Range Minimum Value
-    - Lighting -> Shadows -> Shadow Range Maximum Value
-    - Lighting -> Lighting -> Show Lights By Type
-    - Lighting -> Lighting -> Exposure
-    - Lighting -> Lighting -> Lighting Debug Mode
-    - Lighting -> Lighting ->  -> Mix Albedo
-    - Lighting -> Lighting ->  -> Intensity scale
-    - Lighting -> Lighting -> Light Hierarchy Debug Mode
-    - Lighting -> Material Overrides -> Override Smoothness
-    - Lighting -> Material Overrides ->  -> Smoothness
-    - Lighting -> Material Overrides -> Override Albedo
-    - Lighting -> Material Overrides ->  -> Albedo
-    - Lighting -> Material Overrides -> Override Normal
-    - Lighting -> Material Overrides -> Override Specular Color
-    - Lighting -> Material Overrides ->  -> Specular Color
-    - Lighting -> Material Overrides -> Override Ambient Occlusion
-    - Lighting -> Material Overrides ->  -> Ambient Occlusion
-    - Lighting -> Material Overrides -> Override Emissive Color
-    - Lighting -> Material Overrides ->  -> Emissive Color
-    - Lighting -> Fullscreen Debug Mode
-    - Lighting ->  -> Screen Space Shadow Index
-    - Lighting ->  -> Ray Tracing Acceleration Structure View
-    - Lighting ->  -> Ray Tracing Acceleration Structure Mode
-    - Lighting -> Display Cookie Atlas
-    - Lighting -> Display Reflection Probe Atlas
-    - Lighting ->  -> Light Index
-    - Lighting ->  -> Light Category
-    - Lighting -> Tile/Cluster Debug
-    - Lighting ->  -> Tile/Cluster Debug By Category
-    - Lighting ->  ->  -> Cluster Debug Mode
-    - Lighting ->  ->  -> Cluster Distance
-    - Lighting -> Display Sky Reflection
-    - Lighting ->  -> Sky Reflection Mipmap
-    - Lighting ->  -> Light Volume Debug Type
-    - Lighting ->  -> Max Debug Light Count
-    - Lighting ->  -> Mip Level
-    - Lighting ->  -> Clear Cookie Atlas
-    - Lighting ->  -> Slice
-    - Lighting ->  -> Clear Reflection Probe Atlas
-    - Lighting ->  -> Apply Exposure
-    - Lighting -> Debug Overlay Screen Ratio
-    - Rendering -> Rendering Debug
-    - Rendering -> HDR
-    - Rendering -> Decals
-    - Rendering -> GPU Resident Drawer Settings
-    - Rendering -> Occlusion Context Stats
-    - Rendering -> Instance Culler Stats
-    - Rendering -> Render Graph
-    - Probe Volumes -> Subdivision Visualization -> Display Cells
-    - Probe Volumes -> Subdivision Visualization -> Display Bricks
-    - Probe Volumes -> Subdivision Visualization -> Debug Draw Distance
-    - Probe Volumes -> Subdivision Preview -> Live Updates
-    - Probe Volumes -> Subdivision Preview ->  -> Cell Updates Per Frame
-    - Probe Volumes -> Subdivision Preview ->  -> Update Frequency
-    - Probe Volumes -> Probe Visualization -> Display Probes
-    - Probe Volumes -> Probe Visualization ->  -> Probe Shading Mode
-    - Probe Volumes -> Probe Visualization ->  -> Debug Size
-    - Probe Volumes -> Probe Visualization ->  -> Exposure Compensation
-    - Probe Volumes -> Probe Visualization ->  -> Max Subdivisions Displayed
-    - Probe Volumes -> Probe Visualization ->  -> Min Subdivisions Displayed
-    - Probe Volumes -> Probe Visualization -> Debug Probe Sampling
-    - Probe Volumes -> Probe Visualization ->  -> Debug With Sampling Noise
-    - Probe Volumes -> Probe Visualization -> Virtual Offset Debug
-    - Probe Volumes -> Probe Visualization -> Debug Draw Distance
-    - Probe Volumes -> Probe Adjustment Volumes -> Auto Display Probes
-    - Probe Volumes -> Probe Adjustment Volumes -> Isolate Affected
-    - Probe Volumes -> Streaming -> Freeze Streaming
-    - Probe Volumes -> Streaming -> Display Streaming Score
-    - Probe Volumes -> Streaming -> Maximum cell streaming
-    - Probe Volumes -> Streaming ->  -> Loaded Cells Per Frame
-    - Probe Volumes -> Streaming -> Display Index Fragmentation
-    - Probe Volumes -> Streaming -> Verbose Log
-    - Probe Volumes -> Streaming -> Debug Streaming
-    - Camera -> Frame Settings
-    - Camera -> Rendering
-    - Camera -> Lighting
-    - Camera -> Async Compute
-    - Camera -> Light Loop
-    - Volume -> Camera
-    - Volume -> Component
-    - Lighting -> Lighting -> Show Lights By Type -> Directional Lights
-    - Lighting -> Lighting -> Show Lights By Type -> Punctual Lights
-    - Lighting -> Lighting -> Show Lights By Type -> Area Lights
-    - Lighting -> Lighting -> Show Lights By Type -> Reflection Probes
-    - Camera -> Rendering -> Lit Shader Mode
-    - Camera -> Rendering -> Clear GBuffers
-    - Camera -> Rendering -> Full Depth Prepass within Deferred
-    - Camera -> Rendering -> Opaque Objects
-    - Camera -> Rendering -> Transparent Objects
-    - Camera -> Rendering -> Transparent Prepass
-    - Camera -> Rendering -> Transparent Postpass
-    - Camera -> Rendering -> Low Resolution Transparent
-    - Camera -> Rendering -> Refraction
-    - Camera -> Rendering -> Water
-    - Camera -> Rendering -> Water Exclusion
-    - Camera -> Rendering -> Water Decals
-    - Camera -> Rendering -> Compute Thickness
-    - Camera -> Rendering -> Decals
-    - Camera -> Rendering -> Decal Layers
-    - Camera -> Rendering -> Rendering Layer Mask Buffer
-    - Camera -> Rendering -> Ray Tracing
-    - Camera -> Rendering -> RaytracingVFX
-    - Camera -> Rendering -> Custom Pass
-    - Camera -> Rendering -> Variable Rate Shading
-    - Camera -> Rendering -> Motion Vectors
-    - Camera -> Rendering -> Opaque Object Motion
-    - Camera -> Rendering -> Transparent Object Motion
-    - Camera -> Rendering -> Distortion
-    - Camera -> Rendering -> Rough Distortion
-    - Camera -> Rendering -> Post-process
-    - Camera -> Rendering -> Custom Post-process
-    - Camera -> Rendering -> Stop NaN
-    - Camera -> Rendering -> Depth Of Field
-    - Camera -> Rendering -> Motion Blur
-    - Camera -> Rendering -> Panini Projection
-    - Camera -> Rendering -> Bloom
-    - Camera -> Rendering -> Screen Space Lens Flare
-    - Camera -> Rendering -> Lens Distortion
-    - Camera -> Rendering -> Chromatic Aberration
-    - Camera -> Rendering -> Vignette
-    - Camera -> Rendering -> Color Grading
-    - Camera -> Rendering -> Film Grain
-    - Camera -> Rendering -> Dithering
-    - Camera -> Rendering -> Anti-aliasing
-    - Camera -> Rendering -> Tonemapping
-    - Camera -> Rendering -> Lens Flare Data Driven
-    - Camera -> Rendering -> After Post-process
-    - Camera -> Rendering -> Depth Test
-    - Camera -> Rendering -> Virtual Texturing
-    - Camera -> Rendering -> Asymmetric Projection
-    - Camera -> Rendering -> Screen Coordinates Override
-    - Camera -> Rendering -> High Quality Line Rendering
-    - Camera -> Lighting -> Shadow Maps
-    - Camera -> Lighting -> Contact Shadows
-    - Camera -> Lighting -> Adaptive Probe Volumes
-    - Camera -> Lighting -> Normalize Reflection Probes
-    - Camera -> Lighting -> Screen Space Shadows
-    - Camera -> Lighting -> Shadowmask
-    - Camera -> Lighting -> Screen Space Reflection
-    - Camera -> Lighting -> Transparents
-    - Camera -> Lighting -> Screen Space Global Illumination
-    - Camera -> Lighting -> Screen Space Ambient Occlusion
-    - Camera -> Lighting -> Transmission
-    - Camera -> Lighting -> Fog
-    - Camera -> Lighting -> Volumetric Fog
-    - Camera -> Lighting -> Reprojection
-    - Camera -> Lighting -> Light Layers
-    - Camera -> Lighting -> Exposure Control
-    - Camera -> Lighting -> Reflection Probe
-    - Camera -> Lighting -> Planar Reflection Probe
-    - Camera -> Lighting -> Metallic Indirect Fallback
-    - Camera -> Lighting -> Sky Reflection
-    - Camera -> Lighting -> Direct Specular Lighting
-    - Camera -> Lighting -> Subsurface Scattering
-    - Camera -> Lighting -> Volumetric Clouds
-    - Camera -> Lighting -> Full Resolution Clouds For Sky
-    - Rendering -> Rendering Debug -> Fullscreen Debug Mode
-    - Rendering -> Rendering Debug -> Mipmap Streaming -> Disable Mip Caching
-    - Rendering -> Rendering Debug -> Mipmap Streaming -> Debug View
-    - Rendering -> Rendering Debug -> Color Picker -> Debug Mode
-    - Rendering -> Rendering Debug -> Color Picker -> Font Color
-    - Rendering -> Rendering Debug -> False Color Mode
-    - Rendering -> Rendering Debug -> Freeze Camera For Culling
-    - Rendering -> Rendering Debug -> Color Monitors -> Waveform
-    - Rendering -> Rendering Debug -> Color Monitors -> Vectorscope
-    - Rendering -> Rendering Debug -> Color Monitors -> Size
-    - Rendering -> Rendering Debug -> History Buffers -> Buffer
-    - Rendering -> Rendering Debug -> History Buffers -> Frame Index
-    - Rendering -> HDR -> DebugMode
-    - Rendering -> Decals -> #Atlas Texture For Decals -> Display Atlas
-    m_Values:
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
+    m_Keys: []
+    m_Values: []
   m_Settings: {fileID: 0}
 --- !u!114 &13
 MonoBehaviour:
@@ -1128,13 +726,13 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: 70204
+    - m_Data: 60472
     m_LastClickedID:
-      m_Data: 70204
+      m_Data: 60472
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 70148
-    - m_Data: 70152
+    - m_Data: 56550
+    - m_Data: 60418
     - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1166,7 +764,9 @@ MonoBehaviour:
     m_SelectedIDs: []
     m_LastClickedID:
       m_Data: 0
-    m_ExpandedIDs: []
+    m_ExpandedIDs:
+    - m_Data: 0
+    - m_Data: 56550
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1193,9 +793,8 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_Data: 74382
-    m_LastClickedInstanceID: 74382
+    m_SelectedInstanceIDs: []
+    m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
@@ -1223,7 +822,7 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
     m_NewAssetIndexInList: -1
-    m_ScrollPosition: {x: 0, y: 0}
+    m_ScrollPosition: {x: 0, y: 3.5}
     m_GridSize: 64
   m_SkipHiddenPackages: 0
   m_DirectoriesAreaWidth: 207
@@ -1321,16 +920,11 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_Data: 74382
+      m_SelectedIDs: []
       m_LastClickedID:
-        m_Data: 74382
+        m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -94230
-      - m_Data: -94228
-      - m_Data: -79678
-      - m_Data: -79676
-      - m_Data: -62228
+      - m_Data: -1314
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1938,9 +1532,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -10.367553, y: 8.606203, z: 0.8555887}
+    m_Target: {x: 18.510338, y: -2.4577506, z: 3.735685}
     speed: 2
-    m_Value: {x: -10.367553, y: 8.606203, z: 0.8555887}
+    m_Value: {x: 18.510338, y: -2.4577506, z: 3.735685}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1986,9 +1580,9 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.13557953, y: 0.6671078, z: 0.1253172, w: -0.7217187}
+    m_Target: {x: -0.077070385, y: -0.6260062, z: 0.062371332, w: -0.77348566}
     speed: 2
-    m_Value: {x: 0.13666217, y: 0.6669201, z: 0.12631792, w: -0.72151566}
+    m_Value: {x: -0.07707062, y: -0.62600815, z: 0.062371526, w: -0.77348804}
   m_Size:
     m_Target: 10
     speed: 2
